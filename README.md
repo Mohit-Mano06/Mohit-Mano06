@@ -23,7 +23,7 @@ Always learning, building, and improving.
 
 ## Activity
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Mohit-Mano06&hide_rank=true&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=Mohit-Mano06&hide_rank=true&show_icons=true&include_all_commits=true&theme=dark)
-
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Mohit-Mano06)](https://github.com/stats-organization/github-stats-extended)
 
 ## 🌐 Socials:
 [![linkedin](https://www.readmecodegen.com/api/social-icon?name=linkedin&size=48&animation=shake&animationDuration=2.5&showText=true&textColor=%230a66c2)](https://www.linkedin.com/in/mohit-manoharan-2ba16722a/)
